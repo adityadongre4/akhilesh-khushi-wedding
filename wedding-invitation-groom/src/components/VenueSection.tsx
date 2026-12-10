@@ -118,21 +118,44 @@ export const VenueSection: React.FC<{ wedding: WeddingConfig }> = ({ wedding }) 
             </div>
           </div>
 
-          {/* Travel & Amenities Grid */}
-          <div className="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-6 border-t border-[var(--accent-gold)]/20">
-            <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--accent-gold)]/20">
-              <div className="p-2.5 rounded-xl bg-[var(--brand-crimson-dark)]/40 border border-[var(--accent-gold)]/30 text-[var(--accent-gold)] shrink-0">
-                <Plane className="w-5 h-5" />
-              </div>
-              <div>
-                <h4 className="font-cinzel text-xs font-bold text-[var(--text-secondary)] uppercase">
-                  {t('venue.byAir')}
-                </h4>
-                <p className="text-xs font-sans text-[var(--text-secondary)] mt-1">
-                  {venue.airportDistance}
-                </p>
-              </div>
-            </div>
+         
+{/* Travel & Amenities Grid */}
+{(venue.airportDistance || venue.railwayDistance) && (
+  <div className="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-6 border-t border-[var(--accent-gold)]/20">
+    {venue.airportDistance && (
+      <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--accent-gold)]/20">
+        <div className="p-2.5 rounded-xl bg-[var(--brand-crimson-dark)]/40 border border-[var(--accent-gold)]/30 text-[var(--accent-gold)] shrink-0">
+          <Plane className="w-5 h-5" />
+        </div>
+        <div>
+          <h4 className="font-cinzel text-xs font-bold text-[var(--text-secondary)] uppercase">
+            {t('venue.byAir')}
+          </h4>
+          <p className="text-xs font-sans text-[var(--text-secondary)] mt-1">
+            {venue.airportDistance}
+          </p>
+        </div>
+      </div>
+    )}
+
+    {venue.railwayDistance && (
+      <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--accent-gold)]/20">
+        <div className="p-2.5 rounded-xl bg-[var(--brand-crimson-dark)]/40 border border-[var(--accent-gold)]/30 text-[var(--accent-gold)] shrink-0">
+          <Train className="w-5 h-5" />
+        </div>
+        <div>
+          <h4 className="font-cinzel text-xs font-bold text-[var(--text-secondary)] uppercase">
+            {t('venue.byRail')}
+          </h4>
+          <p className="text-xs font-sans text-[var(--text-secondary)] mt-1">
+            {venue.railwayDistance}
+          </p>
+        </div>
+      </div>
+    )}
+  </div>
+)}
+
 
             <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--accent-gold)]/20">
               <div className="p-2.5 rounded-xl bg-[var(--brand-crimson-dark)]/40 border border-[var(--accent-gold)]/30 text-[var(--accent-gold)] shrink-0">
