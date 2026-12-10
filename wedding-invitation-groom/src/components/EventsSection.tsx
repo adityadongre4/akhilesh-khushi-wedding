@@ -104,15 +104,19 @@ export const EventsSection: React.FC<{ wedding: WeddingConfig }> = ({ wedding })
     }
   };
 
-  const handleAddToCalendar = (event: WeddingEvent) => {
-    addToNativeCalendar({
-      title: isHindi ? `${event.name} • सत्यम एवं हर्षिता विवाह` : `${event.name} • Satyam & Harshita Wedding`,
-      description: `${event.description}\n${isHindi ? 'स्थान' : 'Venue'}: ${event.venue}, ${event.address}`,
-      location: `${event.venue}, ${event.address}`,
-      startDate: wedding.weddingDate,
-      endDate: '2026-12-03T02:00:00',
-    });
-  };
+
+const handleAddToCalendar = (event: WeddingEvent) => {
+  addToNativeCalendar({
+    title: isHindi
+      ? `${event.name} • अखिलेश एवं खुशी का विवाह`
+      : `${event.name} • Akhilesh & Khushi Wedding`,
+    description: event.description,
+    location: `${event.venue}, ${event.address}`,
+    startDate: event.startDate,
+    endDate: event.endDate,
+  });
+};
+
 
   return (
     <section id="events-section" className="py-15 px-4 max-w-6xl mx-auto relative scroll-mt-6">
