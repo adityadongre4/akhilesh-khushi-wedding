@@ -157,34 +157,7 @@ export const weddingDataHindi: WeddingConfig = {
     },
   ],
 
-  gallery: [
-    {
-      id: "g1",
-      url: "/photo1.webp",
-      title: "सुनहरे पल",
-      subtitle: "हमारी खूबसूरत यादें",
-      category: "moments",
-      aspectRatio: "portrait",
-    },
-    {
-      id: "g2",
-      url: "/photo2.webp",
-      title: "एक प्यारी सी नज़र",
-      subtitle: "अनकहे वादे और मुस्कुराहटें",
-      category: "moments",
-      aspectRatio: "portrait",
-      objectPosition: "center top",
-    },
-    {
-      id: "g3",
-      url: "/couple.webp",
-      title: "अखिलेश और खुशी",
-      subtitle: "साथ मिलकर एक नए सफ़र की शुरुआत",
-      category: "moments",
-      aspectRatio: "portrait",
-      objectPosition: "center top",
-    },
-  ],
+  gallery: [],
 
   dressCode: {
     title: "शाही भारतीय परिधान",
