@@ -1,4 +1,3 @@
-
 import { WeddingConfig } from '../types';
 
 export const weddingData: WeddingConfig = {
@@ -89,7 +88,8 @@ export const weddingData: WeddingConfig = {
       motif: "pooja",
       description: "A special family ceremony as loved ones come together to celebrate the wedding traditions and bless the couple.",
       themeColor: "#eab308",
-      image: "/poojan.webp",
+      // Wikimedia Commons: Tel-baan.jpg by NEETIKA AWASTHI, CC BY-SA 4.0.
+      image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Tel-baan.jpg",
     },
     {
       id: "sehra-bandhan",
@@ -105,7 +105,8 @@ export const weddingData: WeddingConfig = {
       motif: "wedding",
       description: "A special wedding moment as the groom prepares for the wedding procession, surrounded by the blessings of family.",
       themeColor: "#dc2626",
-      image: "/wedding.webp",
+      // Wikimedia Commons: Sehrabandi.png by Synther77, CC BY-SA 4.0.
+      image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Sehrabandi.png",
     },
     {
       id: "baraat",
