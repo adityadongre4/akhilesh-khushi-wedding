@@ -16,6 +16,8 @@ export const GallerySection: React.FC<{ wedding: WeddingConfig }> = ({ wedding }
 
   const availableCategories = Array.from(new Set(wedding.gallery.map(p => p.category)));
 
+  if (wedding.gallery.length === 0) return null;
+
   // Keyboard navigation for Lightbox
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
