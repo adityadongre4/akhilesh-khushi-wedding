@@ -72,7 +72,7 @@ export const weddingData: WeddingConfig = {
       motif: "sangeet",
       description: "An evening of music, dance, laughter, and unforgettable celebrations with family and friends.",
       themeColor: "#7c3aed",
-      image: "/royal.webp",
+      image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Indian_wedding_sangeet.jpg",
     },
     {
       id: "tel-bukki",
@@ -89,7 +89,7 @@ export const weddingData: WeddingConfig = {
       description: "A special family ceremony as loved ones come together to celebrate the wedding traditions and bless the couple.",
       themeColor: "#eab308",
       // Wikimedia Commons: Tel-baan.jpg by NEETIKA AWASTHI, CC BY-SA 4.0.
-      image: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Tel-baan.jpg",
+      image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Image_showing_the_Groom%27s_haldi_ceremony_which_is_a_part_of_Hindu_marriages._It_is_one_of_the_traditional_rituals_of_of_India.png",
     },
     {
       id: "sehra-bandhan",
@@ -106,7 +106,7 @@ export const weddingData: WeddingConfig = {
       description: "A special wedding moment as the groom prepares for the wedding procession, surrounded by the blessings of family.",
       themeColor: "#dc2626",
       // Wikimedia Commons: Sehrabandi.png by Synther77, CC BY-SA 4.0.
-      image: "https://upload.wikimedia.org/wikipedia/commons/2/2c/Sehrabandi.png",
+      image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sehragroom.jpg",
     },
     {
       id: "baraat",
@@ -122,7 +122,7 @@ export const weddingData: WeddingConfig = {
       motif: "wedding",
       description: "The groom's grand procession brings together music, dance, and joyful celebrations on the way to the wedding.",
       themeColor: "#ea580c",
-      image: "/royal.webp",
+      image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Baraat_Dance.jpg",
     },
     {
       id: "wedding-phere",
