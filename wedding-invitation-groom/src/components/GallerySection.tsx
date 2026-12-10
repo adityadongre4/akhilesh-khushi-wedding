@@ -16,8 +16,6 @@ export const GallerySection: React.FC<{ wedding: WeddingConfig }> = ({ wedding }
 
   const availableCategories = Array.from(new Set(wedding.gallery.map(p => p.category)));
 
-  if (wedding.gallery.length === 0) return null;
-
   // Keyboard navigation for Lightbox
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -45,6 +43,8 @@ export const GallerySection: React.FC<{ wedding: WeddingConfig }> = ({ wedding }
       document.body.style.overflow = 'auto';
     };
   }, [selectedPhotoIndex]);
+
+  if (wedding.gallery.length === 0) return null;
 
   return (
     <section className="py-20 px-4 max-w-6xl mx-auto relative">
