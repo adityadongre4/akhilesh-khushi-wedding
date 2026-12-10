@@ -176,6 +176,15 @@ export const weddingData: WeddingConfig = {
       aspectRatio: "portrait",
       objectPosition: "center top",
     },
+    {
+      id: "g3",
+      url: "/couple.webp",
+      title: "Akhilesh & Khushi",
+      subtitle: "Together, our forever begins",
+      category: "moments",
+      aspectRatio: "portrait",
+      objectPosition: "center top",
+    },
   ],
 
   dressCode: {
