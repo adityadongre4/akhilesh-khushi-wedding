@@ -73,7 +73,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "sangeet",
       description: "संगीत, नृत्य, हँसी और उमंग से भरी एक यादगार शाम। आइए, परिवार और मित्रों के साथ इस खुशी के अवसर को और भी खास बनाएँ।",
       themeColor: "#7c3aed",
-      image: "/royal.webp",
+      image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Indian_wedding_sangeet.jpg",
     },
     {
       id: "tel-bukki",
@@ -89,7 +89,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "pooja",
       description: "परिवार के सभी सदस्य मिलकर विवाह की शुभ परंपराओं को निभाएँगे और नवयुगल को अपना स्नेह एवं आशीर्वाद प्रदान करेंगे।",
       themeColor: "#eab308",
-      image: "/poojan.webp",
+      image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Image_showing_the_Groom%27s_haldi_ceremony_which_is_a_part_of_Hindu_marriages._It_is_one_of_the_traditional_rituals_of_of_India.png",
     },
     {
       id: "sehra-bandhan",
@@ -105,7 +105,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "wedding",
       description: "परिवारजनों के स्नेह और आशीर्वाद के बीच वर के सेहरा धारण करने की मंगलमय रस्म।",
       themeColor: "#dc2626",
-      image: "/wedding.webp",
+      image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sehragroom.jpg",
     },
     {
       id: "baraat",
@@ -121,7 +121,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "wedding",
       description: "संगीत, नृत्य और उल्लास के साथ निकलेगी वर की भव्य बारात। आइए, इस आनंदमय उत्सव का हिस्सा बनें।",
       themeColor: "#ea580c",
-      image: "/royal.webp",
+      image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Baraat_Dance.jpg",
     },
     {
       id: "wedding-phere",
