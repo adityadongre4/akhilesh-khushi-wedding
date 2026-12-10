@@ -37,7 +37,7 @@ class SoundEngine {
   private getAudioElement(): HTMLAudioElement | null {
     if (typeof window === 'undefined') return null;
     if (!this.audioElement) {
-      this.audioElement = new Audio('/Song.webm');
+      this.audioElement = new Audio('/wedding-song.mp3');
       this.audioElement.loop = true;
       this.audioElement.volume = 0.5;
       this.audioElement.preload = 'auto';
