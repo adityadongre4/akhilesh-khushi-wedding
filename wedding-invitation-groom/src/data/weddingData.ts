@@ -158,34 +158,7 @@ export const weddingData: WeddingConfig = {
     },
   ],
 
-  gallery: [
-    {
-      id: "g1",
-      url: "/photo1.webp",
-      title: "Golden Hour",
-      subtitle: "Our beautiful shared moments",
-      category: "moments",
-      aspectRatio: "portrait",
-    },
-    {
-      id: "g2",
-      url: "/photo2.webp",
-      title: "A Shared Glance",
-      subtitle: "Unspoken promises and joyful smiles",
-      category: "moments",
-      aspectRatio: "portrait",
-      objectPosition: "center top",
-    },
-    {
-      id: "g3",
-      url: "/couple.webp",
-      title: "Akhilesh & Khushi",
-      subtitle: "Together, our forever begins",
-      category: "moments",
-      aspectRatio: "portrait",
-      objectPosition: "center top",
-    },
-  ],
+  gallery: [],
 
   dressCode: {
     title: "Royal Indian & Haute Couture",
