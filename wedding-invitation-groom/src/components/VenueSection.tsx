@@ -157,6 +157,7 @@ export const VenueSection: React.FC<{ wedding: WeddingConfig }> = ({ wedding }) 
 )}
 
 
+        </div>
       </ScrollReveal>
     </section>
   );
