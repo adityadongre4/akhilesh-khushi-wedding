@@ -881,3 +881,84 @@
   }
 }
 
+
+
+/* --- DEEP CRIMSON THEME FOR THE ONE-DAY GENERAL INVITATION --- */
+[data-theme="crimson"] {
+  --bg-primary: #1b070d;
+  --bg-primary-dark: #100308;
+  --bg-secondary: #3a0b19;
+  --bg-card: rgba(43, 7, 18, 0.72);
+  --bg-card-dark: rgba(22, 4, 10, 0.82);
+  --bg-card-elevated: rgba(66, 12, 28, 0.88);
+
+  --text-primary: #fff8f1;
+  --text-secondary: #ead9d4;
+  --text-tertiary: #c5a9a5;
+
+  --accent-gold: #d4af37;
+  --accent-gold-light: #f8e7a5;
+  --brand-crimson: #a51d3b;
+  --brand-crimson-dark: #650d24;
+
+  --bg-image:
+    linear-gradient(to bottom, rgba(27, 7, 13, 0) 0%, rgba(27, 7, 13, 0) 15%, rgba(27, 7, 13, 0) 85%, rgba(27, 7, 13, 1) 100%),
+    linear-gradient(rgba(48, 4, 17, 0.82), rgba(48, 4, 17, 0.82)),
+    url('/bg-midnight.webp');
+  --wax-seal-bg: radial-gradient(circle at 35% 30%, #a51d3b 0%, #650d24 60%, #300611 100%);
+  --wax-seal-shadow: 0 8px 24px rgba(0, 0, 0, 0.6), inset 0 2px 4px rgba(255, 255, 255, 0.25), inset 0 -4px 8px rgba(0, 0, 0, 0.7), 0 0 0 2px rgba(212, 175, 55, 0.5);
+  --envelope-bg: linear-gradient(145deg, #4a1020 0%, #260711 60%, #100308 100%);
+  --envelope-flap-top: #541426;
+  --envelope-flap-inner: #3c0c1a;
+  --envelope-fold: #2d0814;
+  --envelope-bottom: #1b050d;
+
+  --grad-1: #fff3b0;
+  --grad-3: #aa7c11;
+  --grad-5: #f9e29c;
+  --grad-light-1: #ffffff;
+  --grad-light-2: #f7e6b5;
+  --grad-light-3: #dfb758;
+  --grad-light-4: #fae69e;
+
+  --petal-stop-1: #c2410c;
+  --petal-stop-2: #881337;
+  --petal-stop-3: #4c0519;
+}
+
+[data-theme="crimson"] .royal-midnight-card {
+  background: linear-gradient(145deg, rgba(78, 15, 34, 0.78) 0%, rgba(28, 5, 13, 0.88) 100%);
+  border-color: rgba(212, 175, 55, 0.42);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="crimson"] .hero-palace-bg {
+  background-image: linear-gradient(rgba(75, 5, 23, 0.58), rgba(35, 4, 14, 0.72)), url('/bg-midnight.webp') !important;
+  opacity: 0.38 !important;
+}
+
+[data-theme="crimson"] .royal-secondary-btn {
+  background: linear-gradient(135deg, #75152d 0%, #4a0b1d 100%);
+  color: #fff8f1 !important;
+  border-color: rgba(212, 175, 55, 0.55);
+}
+
+[data-theme="crimson"] .royal-secondary-btn:hover {
+  background: linear-gradient(135deg, #951b39 0%, #650d24 100%);
+}
+
+[data-theme="crimson"] .event-motif-box {
+  background: rgba(76, 12, 29, 0.96) !important;
+}
+
+[data-theme="crimson"] .ambient-bokeh-orb {
+  background: radial-gradient(circle, rgba(190, 45, 72, 0.2) 0%, rgba(95, 12, 32, 0.04) 65%, transparent 100%);
+}
+
+[data-theme="crimson"] #royal-envelope-wrapper {
+  background: linear-gradient(145deg, #4a1020 0%, #260711 60%, #100308 100%) !important;
+}
+
+[data-theme="crimson"] .scratch-header {
+  background: linear-gradient(135deg, #75152d 0%, #4a0b1d 100%) !important;
+}
