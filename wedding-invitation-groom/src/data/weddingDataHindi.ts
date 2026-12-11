@@ -34,7 +34,7 @@ export const weddingDataHindi: WeddingConfig = {
     address: "ग्राम पड़रिया, समरधा फॉरेस्ट रोड, क्राइस्ट कॉलेज के सामने, रायसेन रोड, भोपाल, मध्य प्रदेश 462022, भारत",
     googleMapsUrl: "https://share.google/PGCpVGnwkPk6o2hlq",
     appleMapsUrl: "https://maps.apple.com/?q=Samardha+Jungle+Resort+Bhopal",
-    image: "/Wedding-Reception.webp",
+    image: "/marriage_garden1.webp",
     cityImage: "/bhopal.webp",
     airportDistance: "",
     railwayDistance: "",
@@ -153,7 +153,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "wedding",
       description: "नवविवाहित जोड़े को शुभकामनाएँ देने, स्नेह बाँटने और इस मंगलमय अवसर को यादगार बनाने के लिए सादर आमंत्रित हैं।",
       themeColor: "#7c3aed",
-      image: "/marriage_garden1.webp",
+      image: "/Wedding-Reception.webp",
     },
   ],
 
