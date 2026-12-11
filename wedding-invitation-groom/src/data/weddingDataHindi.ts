@@ -7,6 +7,7 @@ export const weddingDataHindi: WeddingConfig = {
       firstName: "अखिलेश",
       fullName: "अखिलेश चावला",
       title: "वर",
+      grandparents: "स्वर्गीय रंजोमल चावला एवं स्वर्गीय गुलीबाई चावला",
       parents: "श्री राजकुमार एवं श्रीमती मीना चावला",
       image: "/male.webp"
     },
