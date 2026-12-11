@@ -157,7 +157,17 @@ export const weddingDataHindi: WeddingConfig = {
     },
   ],
 
-  gallery: [],
+  gallery: [
+    {
+      id: "g3",
+      url: "/couple.webp",
+      title: "अखिलेश और खुशी",
+      subtitle: "साथ मिलकर एक नए सफ़र की शुरुआत",
+      category: "moments",
+      aspectRatio: "portrait",
+      objectPosition: "center top",
+    },
+  ],
 
   dressCode: {
     title: "शाही भारतीय परिधान",
