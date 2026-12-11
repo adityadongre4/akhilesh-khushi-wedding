@@ -33,7 +33,7 @@ export const weddingData: WeddingConfig = {
     address: "Village Padaria, Samardha Forest Road, Opposite Christ College, Raisen Road, Bhopal, Madhya Pradesh 462022, India",
     googleMapsUrl: "https://share.google/PGCpVGnwkPk6o2hlq",
     appleMapsUrl: "https://maps.apple.com/?q=Samardha+Jungle+Resort+Bhopal",
-    image: "/Wedding-Reception.webp",
+    image: "/marriage_garden1.webp",
     cityImage: "/bhopal.webp",
     airportDistance: "",
     railwayDistance: "",
@@ -154,7 +154,7 @@ export const weddingData: WeddingConfig = {
       motif: "wedding",
       description: "Join us for an evening of celebration, warm wishes, and wonderful memories as we celebrate the newlyweds.",
       themeColor: "#7c3aed",
-      image: "/marriage_garden1.webp",
+      image: "/Wedding-Reception.webp",
     },
   ],
 
