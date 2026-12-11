@@ -99,7 +99,7 @@ export const GallerySection: React.FC<{ wedding: WeddingConfig }> = ({ wedding }
               key={photo.id}
               onClick={() => setSelectedPhotoIndex(index)}
               data-cursor="VIEW"
-              className={`relative rounded-2xl overflow-hidden border border-[var(--accent-gold)]/30 bg-[var(--bg-card)] group cursor-pointer shadow-lg hover:border-[var(--accent-gold)] hover:shadow-[0_15px_35px_rgba(212,175,55,0.2)] transition-all duration-500 ${
+              className={`relative rounded-2xl overflow-hidden border border-[var(--accent-gold)]/30 bg-black/50 group cursor-pointer shadow-lg hover:border-[var(--accent-gold)] hover:shadow-[0_15px_35px_rgba(212,175,55,0.2)] transition-all duration-500 ${
                 isSpanTwo ? 'sm:col-span-2' : ''
               } ${photo.aspectRatio === 'portrait' ? 'h-[480px]' : 'h-72'}`}
             >
@@ -108,7 +108,7 @@ export const GallerySection: React.FC<{ wedding: WeddingConfig }> = ({ wedding }
                 alt={photo.title}
                 referrerPolicy="no-referrer"
                 style={{ objectPosition: photo.objectPosition || 'center' }}
-                className="w-full h-full object-cover filter brightness-95 contrast-105 group-hover:scale-108 transition-transform duration-700"
+                className="w-full h-full object-contain bg-black/35 px-1 py-1 filter brightness-95 contrast-105 transition-transform duration-700"
               />
 
               {/* Gold Gradient Overlay on Hover */}
