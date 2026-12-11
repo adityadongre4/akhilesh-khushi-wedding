@@ -84,6 +84,32 @@ export const HeroSection: React.FC<{
           </h1>
         </div>
 
+        {/* Family lineage introduction beneath the couple's names */}
+        <div className="relative z-10 mt-4 mb-2 w-full max-w-xl space-y-3 text-center">
+          <div className="space-y-1">
+            <p className="font-cinzel text-sm sm:text-base font-bold text-[var(--accent-gold-light)]">
+              {wedding.couple.groom.fullName}
+            </p>
+            {wedding.couple.groom.grandparents && (
+              <p className="text-[11px] sm:text-xs font-sans text-[var(--text-secondary)] leading-relaxed">
+                {t('couple.grandsonOf')} {wedding.couple.groom.grandparents}
+              </p>
+            )}
+            <p className="text-[11px] sm:text-xs font-sans text-[var(--text-secondary)] leading-relaxed">
+              {t('couple.sonOf')} {wedding.couple.groom.parents}
+            </p>
+          </div>
+          <div className="mx-auto w-16 h-px bg-[var(--accent-gold)]/50" />
+          <div className="space-y-1">
+            <p className="font-cinzel text-sm sm:text-base font-bold text-[var(--accent-gold-light)]">
+              {wedding.couple.bride.fullName}
+            </p>
+            <p className="text-[11px] sm:text-xs font-sans text-[var(--text-secondary)] leading-relaxed">
+              {t('couple.daughterOf')} {wedding.couple.bride.parents}
+            </p>
+          </div>
+        </div>
+
         <GoldDivider variant="imperial" className="w-full max-w-sm my-3" />
 
         {/* Date & Venue Inscription Plaque */}
