@@ -14,9 +14,9 @@ export default defineConfig(({ mode }) => {
   const socialDescription = isGeneralInvite
     ? 'The Chawla and Raichandani families invite you to celebrate Akhilesh and Khushi on 18 January 2027 at Samardha Jungle Resort, Bhopal.'
     : 'Join the Chawla and Raichandani families for the wedding celebrations of Akhilesh Chawla and Khushi Raichandani on 17–18 January 2027 at Samardha Jungle Resort, Bhopal.';
-  const socialImage = 'https://'
-    + (isGeneralInvite ? 'akhi-khushi-wedding' : 'akhilesh-khushi-wedding')
-    + '.pages.dev/couple.webp';
+  const inviteHost = isGeneralInvite ? 'akhi-khushi-wedding' : 'akhilesh-khushi-wedding';
+  const socialUrl = 'https://' + inviteHost + '.pages.dev/';
+  const socialImage = socialUrl + 'couple.webp';
 
   return {
     plugins: [
@@ -28,7 +28,8 @@ export default defineConfig(({ mode }) => {
           return html
             .replaceAll('__INVITE_TITLE__', socialTitle)
             .replaceAll('__INVITE_DESCRIPTION__', socialDescription)
-            .replaceAll('__INVITE_IMAGE__', socialImage);
+            .replaceAll('__INVITE_IMAGE__', socialImage)
+            .replaceAll('__INVITE_URL__', socialUrl);
         },
       },
     ],
