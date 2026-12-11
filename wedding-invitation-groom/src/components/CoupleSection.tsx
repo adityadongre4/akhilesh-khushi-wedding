@@ -53,7 +53,12 @@ export const CoupleSection: React.FC<{ wedding: WeddingConfig }> = ({ wedding })
                   {groom.fullName}
                 </h3>
                 
-                <div className="text-xs font-cinzel font-semibold text-[var(--accent-gold)] tracking-wider uppercase mt-1">
+                {groom.grandparents && (
+                  <div className="text-xs font-cinzel font-semibold text-[var(--text-secondary)] tracking-wider mt-2 leading-relaxed">
+                    {t('couple.grandsonOf')} {groom.grandparents}
+                  </div>
+                )}
+                <div className="text-xs font-cinzel font-semibold text-[var(--accent-gold)] tracking-wider mt-1 leading-relaxed">
                   {t('couple.sonOf')} {groom.parents}
                 </div>
 
