@@ -4,6 +4,10 @@ import App from './App.tsx';
 import './index.css';
 import { LanguageProvider } from './context/LanguageContext';
 
+if (import.meta.env.VITE_INVITE_VARIANT === 'general') {
+  document.documentElement.setAttribute('data-theme', 'crimson');
+}
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <LanguageProvider>
