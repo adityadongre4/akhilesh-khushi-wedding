@@ -87,16 +87,25 @@ export default function App() {
 
   const scrollToSection = (sectionId: string, tabName?: 'events' | 'venue') => {
     if (tabName) setActiveNavTab(tabName);
+
+    const scrollToTarget = () => {
+      const target = document.getElementById(sectionId);
+      if (!target) return;
+
+      const targetTop = target.getBoundingClientRect().top + window.scrollY - 24;
+      window.scrollTo({ top: targetTop, left: 0, behavior: 'smooth' });
+    };
+
     if (isEnvelopeOpen) {
       setIsEnvelopeOpen(false);
       setHasOpenedBefore(true);
+      window.setTimeout(() => {
+        window.requestAnimationFrame(scrollToTarget);
+      }, 300);
+      return;
     }
-    setTimeout(() => {
-      const el = document.getElementById(sectionId);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    }, 60);
+
+    window.requestAnimationFrame(scrollToTarget);
   };
 
   const scrollToTop = () => {
