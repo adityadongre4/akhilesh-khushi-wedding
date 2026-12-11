@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
   const socialDescription = isGeneralInvite
     ? 'The Chawla and Raichandani families invite you to celebrate Akhilesh and Khushi on 18 January 2027 at Samardha Jungle Resort, Bhopal.'
     : 'Join the Chawla and Raichandani families for the wedding celebrations of Akhilesh Chawla and Khushi Raichandani on 17–18 January 2027 at Samardha Jungle Resort, Bhopal.';
-  const inviteHost = isGeneralInvite ? 'akhi-khushi-wedding' : 'akhilesh-khushi-wedding';
+  const inviteHost = isGeneralInvite ? 'akhil-khushi-wedding' : 'akhilesh-khushi-wedding';
   const socialUrl = 'https://' + inviteHost + '.pages.dev/';
   const socialImage = socialUrl + 'couple.webp';
 
@@ -39,7 +39,7 @@ export default defineConfig(({ mode }) => {
       },
     },
     server: {
-      // HMR is disabled in AI Studio via DISABLE_HMR env var.
+      // HMR is disabled in AI Studio via DISABLE_HMR env VAR.
       // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
