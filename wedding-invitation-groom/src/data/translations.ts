@@ -57,6 +57,7 @@ export const translations = {
       title: "The Groom & The Bride",
       daughterOf: "Daughter of",
       sonOf: "Son of",
+      grandsonOf: "Grandson of",
     },
     events: {
       subtitle: "Sacred Ceremonies & Celebrations",
@@ -176,6 +177,7 @@ export const translations = {
       title: "वर एवं वधू परिचय",
       daughterOf: "सुपुत्री:",
       sonOf: "सुपुत्र:",
+      grandsonOf: "पौत्र:",
     },
     events: {
       subtitle: "मांगलिक उत्सव एवं रस्में",
