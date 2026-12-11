@@ -962,3 +962,8 @@
 [data-theme="crimson"] .scratch-header {
   background: linear-gradient(135deg, #75152d 0%, #4a0b1d 100%) !important;
 }
+
+
+[data-theme="crimson"] #envelope-modal-overlay > .relative.z-10 > .absolute.inset-0 {
+  background: radial-gradient(circle at center, rgba(74, 16, 32, 0.78) 0%, rgba(16, 3, 8, 0.97) 75%) !important;
+}
