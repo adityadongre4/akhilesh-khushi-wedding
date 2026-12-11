@@ -6,6 +6,7 @@ export const weddingData: WeddingConfig = {
       firstName: "Akhilesh",
       fullName: "Akhilesh Chawla",
       title: "The Groom",
+      grandparents: "Lt. Ranjomal Chawla & Lt. Gulibai Chawla",
       parents: "Mr. Rajkumar & Mrs. Meena Chawla",
       image: "/male.webp"
     },
