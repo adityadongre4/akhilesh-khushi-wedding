@@ -17,6 +17,7 @@ import { GallerySection } from './components/GallerySection';
 import { VenueSection } from './components/VenueSection';
 import { FamilySection } from './components/FamilySection';
 import { ShareSection } from './components/ShareSection';
+import { WelcomeSection } from './components/WelcomeSection';
 import { FinalSection } from './components/FinalSection';
 import { EasterEggModal } from './components/EasterEggs';
 import { ThemeSwitcher } from './components/ThemeSwitcher';
@@ -161,7 +162,10 @@ export default function App() {
         {/* 8. Sacred Vedic Family Blessings (Pathak & Dubey Families) */}
         <FamilySection wedding={activeWeddingData} />
 
-        {/* 9. Social Sharing & WhatsApp Invite Generator */}
+        {/* 9. Family members who look forward to welcoming guests */}
+        <WelcomeSection />
+
+        {/* 10. Social Sharing & WhatsApp Invite Generator */}
         <ShareSection wedding={activeWeddingData} />
 
         {/* 10. Emotional Climax & Closing */}
