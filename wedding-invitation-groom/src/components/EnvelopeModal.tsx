@@ -195,7 +195,7 @@ export const EnvelopeModal: React.FC<EnvelopeModalProps> = ({
 
             {/* Family Invocation */}
             <p className="font-script text-lg sm:text-2xl text-[#140b38] mt-0.5 mb-0.5 leading-tight font-semibold">
-              {isHindi ? 'पाठक परिवार' : 'Pathak Family'}
+              {isHindi ? 'चावला परिवार' : 'Chawla Family'}
             </p>
             <p className="text-[9px] sm:text-[11px] font-cinzel font-semibold tracking-[0.22em] text-[#634812] uppercase mb-1">
               {t('hero.cordiallyInvite')}
