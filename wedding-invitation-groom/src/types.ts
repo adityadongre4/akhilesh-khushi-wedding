@@ -81,6 +81,7 @@ export interface WeddingConfig {
       firstName: string;
       fullName: string;
       title: string;
+      grandparents?: string;
       parents: string;
       image: string;
     };
