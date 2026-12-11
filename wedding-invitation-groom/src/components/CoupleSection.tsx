@@ -82,7 +82,7 @@ export const CoupleSection: React.FC<{ wedding: WeddingConfig }> = ({ wedding })
                   src={bride.image}
                   alt={bride.fullName}
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover object-[center_15%] filter brightness-95 contrast-105 group-hover:scale-110 transition-transform duration-700"
+                  className="w-full h-full object-cover object-[center_15%] scale-[1.08] filter brightness-95 contrast-105 group-hover:scale-[1.16] transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[var(--bg-primary-dark)]/85 via-transparent to-transparent pointer-events-none" />
                 <div className="absolute bottom-3 left-0 right-0 text-center">
