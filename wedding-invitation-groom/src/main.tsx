@@ -6,6 +6,7 @@ import { LanguageProvider } from './context/LanguageContext';
 
 if (import.meta.env.VITE_INVITE_VARIANT === 'general') {
   document.documentElement.setAttribute('data-theme', 'crimson');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#4a1020');
 }
 
 createRoot(document.getElementById('root')!).render(
