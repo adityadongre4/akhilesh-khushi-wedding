@@ -40,7 +40,7 @@ class SoundEngine {
       this.audioElement = new Audio('/wedding-song.mp3');
       this.audioElement.loop = true;
       this.audioElement.volume = 0.5;
-      this.audioElement.preload = 'auto';
+      this.audioElement.preload = 'none';
       this.audioElement.setAttribute('playsinline', 'true');
       (this.audioElement as any).playsInline = true;
 
@@ -316,10 +316,8 @@ class SoundEngine {
     if (this.autoplayInitialized || typeof window === 'undefined') return;
     this.autoplayInitialized = true;
 
-    // 1. Preload and attempt playback immediately
-    this.startAmbientMelody();
-
-    // 2. Set up fallback interaction listeners in case browser blocks unmuted playback without gesture
+    // Wait for the guest's first interaction before creating/downloading the music.
+    // 1. Set up interaction listeners so playback starts only after a user gesture
     const interactionEvents = ['click', 'touchstart', 'touchend', 'pointerdown', 'keydown'];
 
     const removeListeners = () => {
