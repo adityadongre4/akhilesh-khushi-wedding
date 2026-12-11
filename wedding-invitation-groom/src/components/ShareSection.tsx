@@ -20,7 +20,7 @@ export const ShareSection: React.FC<{ wedding: WeddingConfig }> = ({ wedding }) 
     };
   }, [showQR]);
 
-  const shareUrl = "https://satyam-weds-harshita.vercel.app";
+  const shareUrl = window.location.origin;
   
   const inviteMessage = isHindi
     ? `🪔 *॥ श्री गणेशाय नमः ॥* 🪔
@@ -43,7 +43,7 @@ ${shareUrl}
 
 स्नेहाकांक्षी:  
 ❤️ *${wedding.couple.groom.firstName} एवं ${wedding.couple.bride.firstName}* ❤️
-समस्त पाठक एवं दुबे परिवार`
+समस्त चावला एवं रायचंदानी परिवार`
     : `🪔 *॥ श्री गणेशाय नमः ॥* 🪔
 
 ✨ *शुभ विवाह* ✨
@@ -67,7 +67,7 @@ ${shareUrl}
 
 With heartfelt love,  
 ❤️ *${wedding.couple.groom.firstName} & ${wedding.couple.bride.firstName}* ❤️
-Pathak & Dubey Families
+Chawla & Raichandani Families
 
 _We look forward to celebrating this beautiful beginning with you._ 🥂🌸`;
 
@@ -169,7 +169,7 @@ _We look forward to celebrating this beautiful beginning with you._ 🥂🌸`;
             </div>
 
             <div className="text-xs md:text-sm font-cinzel text-[var(--accent-gold)] font-bold tracking-widest">
-              {wedding.couple.initials} • Bhopal 2026
+              {wedding.couple.initials} • Bhopal 2027
             </div>
 
             <button
