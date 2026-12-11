@@ -81,7 +81,13 @@ export const EventsSection: React.FC<{ wedding: WeddingConfig }> = ({ wedding })
     }
   };
 
-  const getMotifLabel = (motif: WeddingEvent['motif']) => {
+  const getMotifLabel = (event: WeddingEvent) => {
+    // Tel Bukki has its own ceremony label, not the generic Mata Poojan label.
+    if (event.id === 'tel-bukki') {
+      return isHindi ? event.name : 'Tel Bukki';
+    }
+
+    const motif = event.motif;
     if (isHindi) {
       switch (motif) {
         case 'pooja': return 'माता पूजन';
@@ -195,7 +201,7 @@ const handleAddToCalendar = (event: WeddingEvent) => {
                     className="event-motif-badge flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[var(--accent-gold)]/40 text-xs font-cinzel font-bold tracking-wider uppercase bg-black/40 text-[var(--accent-gold)] shadow-sm min-h-[30px]"
                   >
                     <span className="w-1.5 h-1.5 rotate-45 border border-current opacity-80 shrink-0"></span>
-                    <span className="inline-block leading-none transform translate-y-[0.5px]">{getMotifLabel(event.motif)}</span>
+                    <span className="inline-block leading-none transform translate-y-[0.5px]">{getMotifLabel(event)}</span>
                     <span className="w-1.5 h-1.5 rotate-45 border border-current opacity-80 shrink-0"></span>
                   </div>
                 </div>
