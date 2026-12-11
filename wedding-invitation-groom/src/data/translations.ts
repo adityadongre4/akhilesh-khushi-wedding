@@ -62,7 +62,7 @@ export const translations = {
     events: {
       subtitle: "Sacred Ceremonies & Celebrations",
       title: "Wedding Itinerary",
-      intro: "Join us for two days of joyful celebrations, cherished traditions, music, and blessings as we begin this beautiful journey together.",
+      intro: "Join us for joyful celebrations, cherished traditions, music, and blessings as we begin this beautiful journey together.",
       allRituals: "All Rituals",
       saveDateBtn: "Save Date",
       directionsBtn: "Directions",
@@ -182,7 +182,7 @@ export const translations = {
     events: {
       subtitle: "मांगलिक उत्सव एवं रस्में",
       title: "विवाह कार्यक्रम तालिका",
-      intro: "दो दिवसीय पावन उत्सव में पारंपरिक रस्मों, मंगल संगीत और पारिवारिक उल्लास के साथ पधारकर वर-वधू को अपना शुभाशीर्वाद प्रदान करें।",
+      intro: "पावन उत्सव में पारंपरिक रस्मों, मंगल संगीत और पारिवारिक उल्लास के साथ पधारकर वर-वधू को अपना शुभाशीर्वाद प्रदान करें।",
       allRituals: "सभी कार्यक्रम",
       saveDateBtn: "तिथि सहेजें",
       directionsBtn: "मार्ग देखें",
