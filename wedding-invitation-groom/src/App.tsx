@@ -23,6 +23,8 @@ import { EasterEggModal } from './components/EasterEggs';
 import { ThemeSwitcher } from './components/ThemeSwitcher';
 import { useSecurity } from './utils/useSecurity';
 import { sound } from './utils/soundEngine';
+
+const isGeneralInvite = import.meta.env.VITE_INVITE_VARIANT === 'general';
 import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
@@ -36,7 +38,10 @@ export default function App() {
   );
 
   const { isHindi, t } = useLanguage();
-  const activeWeddingData = isHindi ? weddingDataHindi : weddingData;
+  const selectedWeddingData = isHindi ? weddingDataHindi : weddingData;
+  const activeWeddingData = isGeneralInvite
+    ? { ...selectedWeddingData, events: selectedWeddingData.events.filter((event) => event.startDate.startsWith('2027-01-18')) }
+    : selectedWeddingData;
 
   useEffect(() => {
     sound.initAutoplay();
@@ -103,7 +108,7 @@ export default function App() {
       className="min-h-screen bg-[var(--bg-primary)] text-[var(--text-secondary)] font-sans-clean relative overflow-x-hidden selection:bg-[var(--accent-gold)]/30 selection:text-[#ffffff]"
     >
       {/* Theme Switcher (Top Left) */}
-      <ThemeSwitcher theme={theme} setTheme={setTheme} />
+      {!isGeneralInvite && <ThemeSwitcher theme={theme} setTheme={setTheme} />}
 
       {/* Unified Top Right Controls Cluster (Language Toggle & Music Player) */}
       <div className="fixed top-4 right-4 sm:top-5 sm:right-5 z-[70] flex items-center gap-2 sm:gap-2.5">
