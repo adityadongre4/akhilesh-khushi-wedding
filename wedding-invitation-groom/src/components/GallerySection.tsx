@@ -104,6 +104,8 @@ export const GallerySection: React.FC<{ wedding: WeddingConfig }> = ({ wedding }
               } ${photo.aspectRatio === 'portrait' ? 'h-[480px]' : 'h-72'}`}
             >
               <img
+                loading="lazy"
+                decoding="async"
                 src={photo.url}
                 alt={photo.title}
                 referrerPolicy="no-referrer"
