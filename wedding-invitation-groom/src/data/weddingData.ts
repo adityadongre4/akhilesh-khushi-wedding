@@ -17,7 +17,7 @@ export const weddingData: WeddingConfig = {
       image: "/female.webp"
     },
     initials: "A ❤️ K",
-    hashtag: "",
+    hashtag: "#Akhi-Ki-Khushi",
     quote: "In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine.",
   },
 
@@ -33,7 +33,7 @@ export const weddingData: WeddingConfig = {
     address: "Village Padaria, Samardha Forest Road, Opposite Christ College, Raisen Road, Bhopal, Madhya Pradesh 462022, India",
     googleMapsUrl: "https://share.google/PGCpVGnwkPk6o2hlq",
     appleMapsUrl: "https://maps.apple.com/?q=Samardha+Jungle+Resort+Bhopal",
-    image: "/marriage_garden1.webp",
+    image: "/Wedding-Reception.webp",
     cityImage: "/bhopal.webp",
     airportDistance: "",
     railwayDistance: "",
@@ -72,7 +72,7 @@ export const weddingData: WeddingConfig = {
       motif: "sangeet",
       description: "An evening of music, dance, laughter, and unforgettable celebrations with family and friends.",
       themeColor: "#7c3aed",
-      image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Indian_wedding_sangeet.jpg",
+      image: "/Sangeet.webp",
     },
     {
       id: "tel-bukki",
@@ -89,7 +89,7 @@ export const weddingData: WeddingConfig = {
       description: "A special family ceremony as loved ones come together to celebrate the wedding traditions and bless the couple.",
       themeColor: "#eab308",
       // Wikimedia Commons: Tel-baan.jpg by NEETIKA AWASTHI, CC BY-SA 4.0.
-      image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Image_showing_the_Groom%27s_haldi_ceremony_which_is_a_part_of_Hindu_marriages._It_is_one_of_the_traditional_rituals_of_of_India.png",
+      image: "/Tel-Bukki.webp",
     },
     {
       id: "sehra-bandhan",
@@ -106,7 +106,7 @@ export const weddingData: WeddingConfig = {
       description: "A special wedding moment as the groom prepares for the wedding procession, surrounded by the blessings of family.",
       themeColor: "#dc2626",
       // Wikimedia Commons: Sehrabandi.png by Synther77, CC BY-SA 4.0.
-      image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sehragroom.jpg",
+      image: "/Sehra-Bandhan.webp",
     },
     {
       id: "baraat",
@@ -122,7 +122,7 @@ export const weddingData: WeddingConfig = {
       motif: "wedding",
       description: "The groom's grand procession brings together music, dance, and joyful celebrations on the way to the wedding.",
       themeColor: "#ea580c",
-      image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Baraat_Dance.jpg",
+      image: "/Baraat.webp",
     },
     {
       id: "wedding-phere",
@@ -138,7 +138,7 @@ export const weddingData: WeddingConfig = {
       motif: "wedding",
       description: "With the blessings of family and the sacred fire as witness, the couple begins their journey together through the wedding vows.",
       themeColor: "#dc2626",
-      image: "/wedding.webp",
+      image: "/Wedding-Phere.webp",
     },
     {
       id: "wedding-reception",
@@ -167,6 +167,33 @@ export const weddingData: WeddingConfig = {
       category: "moments",
       aspectRatio: "portrait",
       objectPosition: "center top",
+    },
+    {
+      id: "g4",
+      url: "/Couple2.webp",
+      title: "Akhilesh & Khushi",
+      subtitle: "Beautiful moments together",
+      category: "moments",
+      aspectRatio: "portrait",
+      objectPosition: "center",
+    },
+    {
+      id: "g5",
+      url: "/Couple3.webp",
+      title: "Akhilesh & Khushi",
+      subtitle: "Beautiful moments together",
+      category: "moments",
+      aspectRatio: "portrait",
+      objectPosition: "center",
+    },
+    {
+      id: "g6",
+      url: "/Couple4.webp",
+      title: "Akhilesh & Khushi",
+      subtitle: "Beautiful moments together",
+      category: "moments",
+      aspectRatio: "portrait",
+      objectPosition: "center",
     },
   ],
 
