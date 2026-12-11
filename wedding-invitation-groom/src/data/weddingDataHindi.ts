@@ -18,7 +18,7 @@ export const weddingDataHindi: WeddingConfig = {
       image: "/female.webp"
     },
     initials: "A ❤️ K",
-    hashtag: "",
+    hashtag: "#Akhi-Ki-Khushi",
     quote: "इस संसार में आपके जैसा हृदय मेरे लिए कोई नहीं, और आपके लिए मेरे प्रेम जैसा प्रेम कहीं नहीं।",
   },
 
@@ -34,7 +34,7 @@ export const weddingDataHindi: WeddingConfig = {
     address: "ग्राम पड़रिया, समरधा फॉरेस्ट रोड, क्राइस्ट कॉलेज के सामने, रायसेन रोड, भोपाल, मध्य प्रदेश 462022, भारत",
     googleMapsUrl: "https://share.google/PGCpVGnwkPk6o2hlq",
     appleMapsUrl: "https://maps.apple.com/?q=Samardha+Jungle+Resort+Bhopal",
-    image: "/marriage_garden1.webp",
+    image: "/Wedding-Reception.webp",
     cityImage: "/bhopal.webp",
     airportDistance: "",
     railwayDistance: "",
@@ -73,7 +73,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "sangeet",
       description: "संगीत, नृत्य, हँसी और उमंग से भरी एक यादगार शाम। आइए, परिवार और मित्रों के साथ इस खुशी के अवसर को और भी खास बनाएँ।",
       themeColor: "#7c3aed",
-      image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Indian_wedding_sangeet.jpg",
+      image: "/Sangeet.webp",
     },
     {
       id: "tel-bukki",
@@ -89,7 +89,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "pooja",
       description: "परिवार के सभी सदस्य मिलकर विवाह की शुभ परंपराओं को निभाएँगे और नवयुगल को अपना स्नेह एवं आशीर्वाद प्रदान करेंगे।",
       themeColor: "#eab308",
-      image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Image_showing_the_Groom%27s_haldi_ceremony_which_is_a_part_of_Hindu_marriages._It_is_one_of_the_traditional_rituals_of_of_India.png",
+      image: "/Tel-Bukki.webp",
     },
     {
       id: "sehra-bandhan",
@@ -105,7 +105,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "wedding",
       description: "परिवारजनों के स्नेह और आशीर्वाद के बीच वर के सेहरा धारण करने की मंगलमय रस्म।",
       themeColor: "#dc2626",
-      image: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sehragroom.jpg",
+      image: "/Sehra-Bandhan.webp",
     },
     {
       id: "baraat",
@@ -121,7 +121,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "wedding",
       description: "संगीत, नृत्य और उल्लास के साथ निकलेगी वर की भव्य बारात। आइए, इस आनंदमय उत्सव का हिस्सा बनें।",
       themeColor: "#ea580c",
-      image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Baraat_Dance.jpg",
+      image: "/Baraat.webp",
     },
     {
       id: "wedding-phere",
@@ -137,7 +137,7 @@ export const weddingDataHindi: WeddingConfig = {
       motif: "wedding",
       description: "पवित्र अग्नि को साक्षी मानकर और परिवारजनों के आशीर्वाद के साथ अखिलेश एवं खुशी सात वचनों के पावन बंधन में बँधेंगे।",
       themeColor: "#dc2626",
-      image: "/wedding.webp",
+      image: "/Wedding-Phere.webp",
     },
     {
       id: "wedding-reception",
@@ -166,6 +166,33 @@ export const weddingDataHindi: WeddingConfig = {
       category: "moments",
       aspectRatio: "portrait",
       objectPosition: "center top",
+    },
+    {
+      id: "g4",
+      url: "/Couple2.webp",
+      title: "अखिलेश और खुशी",
+      subtitle: "खूबसूरत यादें",
+      category: "moments",
+      aspectRatio: "portrait",
+      objectPosition: "center",
+    },
+    {
+      id: "g5",
+      url: "/Couple3.webp",
+      title: "अखिलेश और खुशी",
+      subtitle: "खूबसूरत यादें",
+      category: "moments",
+      aspectRatio: "portrait",
+      objectPosition: "center",
+    },
+    {
+      id: "g6",
+      url: "/Couple4.webp",
+      title: "अखिलेश और खुशी",
+      subtitle: "खूबसूरत यादें",
+      category: "moments",
+      aspectRatio: "portrait",
+      objectPosition: "center",
     },
   ],
 
