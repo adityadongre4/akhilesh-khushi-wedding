@@ -158,7 +158,17 @@ export const weddingData: WeddingConfig = {
     },
   ],
 
-  gallery: [],
+  gallery: [
+    {
+      id: "g3",
+      url: "/couple.webp",
+      title: "Akhilesh & Khushi",
+      subtitle: "Together, our forever begins",
+      category: "moments",
+      aspectRatio: "portrait",
+      objectPosition: "center top",
+    },
+  ],
 
   dressCode: {
     title: "Royal Indian & Haute Couture",
