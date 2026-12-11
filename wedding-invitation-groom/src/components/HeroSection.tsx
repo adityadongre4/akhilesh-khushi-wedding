@@ -142,7 +142,7 @@ export const HeroSection: React.FC<{
             type="button"
             id="hero-events-cta"
             data-cursor="EVENTS"
-            onClick={handleLittleScroll}
+            onClick={onScrollToEvents}
             className="royal-gold-btn flex-1 flex items-center justify-center px-3 sm:px-6 py-2.5 sm:py-3 rounded-xl font-cinzel text-xs sm:text-sm font-bold tracking-wider uppercase cursor-pointer border border-[var(--accent-gold)] min-h-[46px] sm:min-h-[50px] text-center"
           >
             <span className="leading-tight">{t('hero.eventsCta')}</span>
@@ -152,7 +152,7 @@ export const HeroSection: React.FC<{
             type="button"
             id="hero-venue-cta"
             data-cursor="VENUE"
-            onClick={handleLittleScroll}
+            onClick={onScrollToVenue}
             className="royal-secondary-btn flex-1 flex items-center justify-center px-3 sm:px-6 py-2.5 sm:py-3 rounded-xl font-cinzel text-xs sm:text-sm font-semibold tracking-wider uppercase cursor-pointer min-h-[46px] sm:min-h-[50px] text-center"
           >
             <span className="leading-tight">{t('hero.venueCta')}</span>
