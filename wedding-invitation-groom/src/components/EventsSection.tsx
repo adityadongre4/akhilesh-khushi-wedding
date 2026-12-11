@@ -218,36 +218,6 @@ const handleAddToCalendar = (event: WeddingEvent) => {
                   </div>
                 )}
 
-                {/* Image credits for externally sourced ceremony photographs */}
-                {event.id === 'tel-bukki' && (
-                  <p className="text-[10px] text-right text-[var(--text-secondary)] -mt-3 mb-4">
-                    Photo: <a href="https://commons.wikimedia.org/wiki/File:Image_showing_the_Groom%27s_haldi_ceremony_which_is_a_part_of_Hindu_marriages._It_is_one_of_the_traditional_rituals_of_of_India.png" target="_blank" rel="noreferrer" className="underline hover:text-[var(--accent-gold)]">Karryiana</a>
-                    {' · '}
-                    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer" className="underline hover:text-[var(--accent-gold)]">CC BY-SA 4.0</a>
-                  </p>
-                )}
-                {event.id === 'sangeet' && (
-                  <p className="text-[10px] text-right text-[var(--text-secondary)] -mt-3 mb-4">
-                    Photo: <a href="https://commons.wikimedia.org/wiki/File:Indian_wedding_sangeet.jpg" target="_blank" rel="noreferrer" className="underline hover:text-[var(--accent-gold)]">03Ani03</a>
-                    {' · '}
-                    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer" className="underline hover:text-[var(--accent-gold)]">CC BY-SA 4.0</a>
-                  </p>
-                )}
-                {event.id === 'sehra-bandhan' && (
-                  <p className="text-[10px] text-right text-[var(--text-secondary)] -mt-3 mb-4">
-                    Photo: <a href="https://commons.wikimedia.org/wiki/File:Sehragroom.jpg" target="_blank" rel="noreferrer" className="underline hover:text-[var(--accent-gold)]">SynthContibutor</a>
-                    {' · '}
-                    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer" className="underline hover:text-[var(--accent-gold)]">CC BY-SA 4.0</a>
-                  </p>
-                )}
-                {event.id === 'baraat' && (
-                  <p className="text-[10px] text-right text-[var(--text-secondary)] -mt-3 mb-4">
-                    Photo: <a href="https://commons.wikimedia.org/wiki/File:Baraat_Dance.jpg" target="_blank" rel="noreferrer" className="underline hover:text-[var(--accent-gold)]">03Ani03</a>
-                    {' · '}
-                    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer" className="underline hover:text-[var(--accent-gold)]">CC BY-SA 4.0</a>
-                  </p>
-                )}
-
                 {/* Subtitle & Description */}
                 {event.subTitle && (
                   <div className="font-script text-xl sm:text-2xl text-[var(--text-primary)] mb-2 tracking-wide">
