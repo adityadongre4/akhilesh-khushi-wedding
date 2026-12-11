@@ -21,6 +21,8 @@ const EventImageSlider: React.FC<{ images: string[]; name: string }> = ({ images
       {images.map((image, index) => (
         <img
           key={index}
+          loading="lazy"
+          decoding="async"
           src={image}
           alt={`${name} - ${index + 1}`}
           referrerPolicy="no-referrer"
@@ -204,6 +206,8 @@ const handleAddToCalendar = (event: WeddingEvent) => {
                 ) : (
                   <div className="relative h-44 sm:h-64 rounded-2xl overflow-hidden mb-5 border border-[var(--accent-gold)]/30">
                     <img
+                      loading="lazy"
+                      decoding="async"
                       src={event.image}
                       alt={event.name}
                       referrerPolicy="no-referrer"
