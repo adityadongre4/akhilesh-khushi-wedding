@@ -6,15 +6,15 @@ export const weddingData: WeddingConfig = {
       firstName: "Akhilesh",
       fullName: "Akhilesh Chawla",
       title: "The Groom",
-      grandparents: "Lt. Ranjomal Chawla & Lt. Gulibai Chawla",
-      parents: "Mr. Rajkumar & Mrs. Meena Chawla",
+      grandparents: "Lt. Gulibai Chawla & Lt. Ranjomal Chawla",
+      parents: "Mrs. Meena & Mr. Rajkumar Chawla",
       image: "/male.webp"
     },
     bride: {
       firstName: "Khushi",
       fullName: "Khushi Raichandani",
       title: "The Bride",
-      parents: "Mr. Dhanraj & Mrs. Sunita Raichandani",
+      parents: "Mrs. Sunita & Mr. Dhanraj Raichandani",
       image: "/female.webp"
     },
     initials: "A ❤️ K",
@@ -187,15 +187,7 @@ export const weddingData: WeddingConfig = {
       aspectRatio: "portrait",
       objectPosition: "center",
     },
-    {
-      id: "g6",
-      url: "/Couple4.webp",
-      title: "Akhilesh & Khushi",
-      subtitle: "Beautiful moments together",
-      category: "moments",
-      aspectRatio: "portrait",
-      objectPosition: "center",
-    },
+
   ],
 
   dressCode: {
@@ -220,15 +212,15 @@ export const weddingData: WeddingConfig = {
       {
         family: "The Chawla Family (Groom Side)",
         members: [
-          "Mr. Rajkumar Chawla",
           "Mrs. Meena Chawla",
+          "Mr. Rajkumar Chawla",
         ],
       },
       {
         family: "The Raichandani Family (Bride Side)",
         members: [
-          "Mr. Dhanraj Raichandani",
           "Mrs. Sunita Raichandani",
+          "Mr. Dhanraj Raichandani",
         ],
       },
     ],
