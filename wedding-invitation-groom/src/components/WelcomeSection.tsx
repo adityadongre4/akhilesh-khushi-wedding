@@ -21,7 +21,7 @@ const familyGroups = [
   ],
 ];
 
-const youngerFamily = 'Sakshi, Rahul, Bhoomi, Mahi, Divyam, Sami & Rheo';
+const youngerFamily = 'Sakshi, Rahul, Bhoomi, Mahi, Divyam, Sami & Rheo 🐶';
 
 export const WelcomeSection: React.FC = () => {
   const { isHindi } = useLanguage();
