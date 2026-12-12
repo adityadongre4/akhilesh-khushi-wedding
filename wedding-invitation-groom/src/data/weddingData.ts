@@ -180,7 +180,7 @@ export const weddingData: WeddingConfig = {
     },
     {
       id: "g5",
-      url: "/Couple3.webp",
+      url: "/Couple4.webp",
       title: "Akhilesh & Khushi",
       subtitle: "Beautiful moments together",
       category: "moments",
