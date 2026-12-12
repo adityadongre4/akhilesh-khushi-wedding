@@ -379,7 +379,7 @@ export const EnvelopeModal: React.FC<EnvelopeModalProps> = ({
                 }}
               >
                 <div className="flex flex-col items-center gap-2">
-                  <p className="font-cinzel text-[11px] sm:text-xs font-bold tracking-[0.38em] text-[#9c7820] uppercase">
+                  <p className="font-cinzel text-sm sm:text-[15px] font-bold tracking-[0.38em] text-[#9c7820] uppercase">
                     ~ SSD ~
                   </p>
                   <div className={`text-[11px] sm:text-xs ${isHindi ? 'font-hindi-heading tracking-normal normal-case' : 'font-sans tracking-[0.25em] uppercase font-bold'} text-[#181044]`}>
