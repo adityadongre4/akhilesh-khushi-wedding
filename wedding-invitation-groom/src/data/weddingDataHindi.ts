@@ -179,7 +179,7 @@ export const weddingDataHindi: WeddingConfig = {
     },
     {
       id: "g5",
-      url: "/Couple3.webp",
+      url: "/Couple4.webp",
       title: "अखिलेश और खुशी",
       subtitle: "खूबसूरत यादें",
       category: "moments",
