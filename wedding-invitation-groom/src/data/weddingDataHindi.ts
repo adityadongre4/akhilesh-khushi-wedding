@@ -7,15 +7,15 @@ export const weddingDataHindi: WeddingConfig = {
       firstName: "अखिलेश",
       fullName: "अखिलेश चावला",
       title: "वर",
-      grandparents: "स्वर्गीय रंजोमल चावला एवं स्वर्गीय गुलीबाई चावला",
-      parents: "श्री राजकुमार एवं श्रीमती मीना चावला",
+      grandparents: "स्वर्गीय गुलीबाई चावला एवं स्वर्गीय रंजोमल चावला",
+      parents: "श्रीमती मीना एवं श्री राजकुमार चावला",
       image: "/male.webp"
     },
     bride: {
       firstName: "खुशी",
       fullName: "खुशी रायचंदानी",
       title: "वधू",
-      parents: "श्री धनराज एवं श्रीमती सुनीता रायचंदानी",
+      parents: "श्रीमती सुनीता एवं श्री धनराज रायचंदानी",
       image: "/female.webp"
     },
     initials: "A ❤️ K",
@@ -186,15 +186,7 @@ export const weddingDataHindi: WeddingConfig = {
       aspectRatio: "portrait",
       objectPosition: "center",
     },
-    {
-      id: "g6",
-      url: "/Couple4.webp",
-      title: "अखिलेश और खुशी",
-      subtitle: "खूबसूरत यादें",
-      category: "moments",
-      aspectRatio: "portrait",
-      objectPosition: "center",
-    },
+
   ],
 
   dressCode: {
@@ -219,15 +211,15 @@ export const weddingDataHindi: WeddingConfig = {
       {
         family: "चावला परिवार (वर पक्ष)",
         members: [
-          "श्री राजकुमार चावला",
           "श्रीमती मीना चावला",
+          "श्री राजकुमार चावला",
         ],
       },
       {
         family: "रायचंदानी परिवार (वधू पक्ष)",
         members: [
-          "श्री धनराज रायचंदानी",
           "श्रीमती सुनीता रायचंदानी",
+          "श्री धनराज रायचंदानी",
         ],
       },
     ],
