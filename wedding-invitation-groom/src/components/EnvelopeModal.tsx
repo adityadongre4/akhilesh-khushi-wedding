@@ -365,7 +365,7 @@ export const EnvelopeModal: React.FC<EnvelopeModalProps> = ({
               {/* Sliding Gold Card Content that emerges on tap */}
               <div
                 id="sliding-gold-card"
-                className={`absolute left-4 right-4 sm:left-8 sm:right-8 h-[92%] rounded-xl p-5 sm:p-6 transition-all duration-1000 ease-out flex flex-col items-center justify-between text-center ${
+                className={`absolute left-4 right-4 sm:left-8 sm:right-8 h-[92%] rounded-xl p-5 sm:p-6 transition-all duration-1000 ease-out flex flex-col items-center justify-center gap-3 sm:gap-4 text-center ${
                   stage === 'revealed'
                     ? '-translate-y-10 sm:-translate-y-16 shadow-2xl opacity-100'
                     : stage === 'opening'
@@ -378,30 +378,29 @@ export const EnvelopeModal: React.FC<EnvelopeModalProps> = ({
                   boxShadow: '0 20px 40px rgba(0,0,0,0.8)',
                 }}
               >
-                <div className={`text-[10px] ${isHindi ? 'font-hindi-heading tracking-normal normal-case' : 'font-sans tracking-[0.25em] uppercase font-bold'} text-[#181044]`}>
-                  {t('envelope.royalInvitation')}
+                <div className="flex flex-col items-center gap-2">
+                  <p className="font-cinzel text-[11px] sm:text-xs font-bold tracking-[0.38em] text-[#9c7820] uppercase">
+                    ~ SSD ~
+                  </p>
+                  <div className={`text-[11px] sm:text-xs ${isHindi ? 'font-hindi-heading tracking-normal normal-case' : 'font-sans tracking-[0.25em] uppercase font-bold'} text-[#181044]`}>
+                    {t('envelope.royalInvitation')}
+                  </div>
                 </div>
 
-                <div className="my-1">
-                  <div className="font-cinzel-dec text-xl sm:text-2xl font-bold text-[#140b38] tracking-wider pt-2 pb-0.5 leading-normal">
+                <div className="flex flex-col items-center gap-1">
+                  <div className="font-cinzel-dec text-2xl sm:text-3xl font-bold text-[#140b38] tracking-wider leading-normal">
                     {wedding.couple.groom.firstName} & {wedding.couple.bride.firstName}
                   </div>
-                  <div className={`text-xs sm:text-sm ${isHindi ? 'font-hindi-heading' : 'font-cinzel tracking-[0.22em] uppercase'} font-semibold text-[#6e5015] mt-1 pb-0.5`}>
+                  <div className={`text-xs sm:text-sm ${isHindi ? 'font-hindi-heading' : 'font-cinzel tracking-[0.22em] uppercase'} font-semibold text-[#6e5015] mt-1`}>
                     {t('envelope.areGettingMarried')}
                   </div>
                 </div>
 
-                <div className="text-xs font-cinzel font-semibold text-[#181044] tracking-widest border-y border-[#aa7c11]/40 py-1 px-4">
-                  {wedding.displayDate}
-                </div>
+                <GoldDivider variant="lotus" className="w-full max-w-[13rem] mx-auto" />
 
-                <div className="text-[10px] font-sans font-semibold text-[#6e5015] uppercase tracking-wider">
-                  {wedding.venue.name}
-                </div>
-
-                <div 
+                <div
                   onClick={handleDismiss}
-                  className="mt-2 flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#181044] via-[#281b6e] to-[#181044] text-[#ffffff] border border-[var(--accent-gold)]/60 text-xs sm:text-sm font-cinzel font-bold uppercase tracking-wider shadow-md hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] cursor-pointer hover:scale-105 transition-all"
+                  className="mt-1 flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#181044] via-[#281b6e] to-[#181044] text-[#ffffff] border border-[var(--accent-gold)]/60 text-xs sm:text-sm font-cinzel font-bold uppercase tracking-wider shadow-md hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] cursor-pointer hover:scale-105 transition-all"
                 >
                   <ChevronDown className="w-3.5 h-3.5 opacity-0 shrink-0" />
                   <span className="leading-normal pt-0.5 pb-0.5 inline-block">{t('common.viewInvitation')}</span>
