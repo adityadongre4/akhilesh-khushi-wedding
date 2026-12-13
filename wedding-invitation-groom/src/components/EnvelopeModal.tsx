@@ -365,7 +365,7 @@ export const EnvelopeModal: React.FC<EnvelopeModalProps> = ({
               {/* Sliding Gold Card Content that emerges on tap */}
               <div
                 id="sliding-gold-card"
-                className={`absolute left-4 right-4 sm:left-8 sm:right-8 h-[92%] rounded-xl p-5 sm:p-6 transition-all duration-1000 ease-out flex flex-col items-center justify-center gap-3 sm:gap-4 text-center ${
+                className={`absolute left-4 right-4 sm:left-8 sm:right-8 h-[92%] rounded-xl px-5 pt-8 pb-5 sm:px-6 sm:pt-9 sm:pb-6 transition-all duration-1000 ease-out flex flex-col items-center justify-center gap-3 sm:gap-4 text-center ${
                   stage === 'revealed'
                     ? '-translate-y-10 sm:-translate-y-16 shadow-2xl opacity-100'
                     : stage === 'opening'
